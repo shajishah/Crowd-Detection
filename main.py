@@ -18,6 +18,8 @@ from llm_reporter import LLMReporter
 from datetime import datetime
 from outlier_detector import BehavioralAnomaly, AnomalyType
 
+import utils.transport
+import utils.session
 # Load environment variables from .env file
 load_dotenv()
 
